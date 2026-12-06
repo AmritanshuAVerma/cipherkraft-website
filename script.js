@@ -93,7 +93,7 @@
 
   // Company pages link here with ?company=..., which preselects the dropdown
   var company = params.get('company');
-  if (company && /^(general|altevance|dost|lux)$/.test(company)) {
+  if (company && /^(general|altevance|dost|friendship)$/.test(company)) {
     form.elements.company.value = company;
   }
 

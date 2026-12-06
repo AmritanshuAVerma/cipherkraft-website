@@ -90,10 +90,10 @@ if ($name === '' || $message === '' || !filter_var($email, FILTER_VALIDATE_EMAIL
 
 // Which group company the enquiry is for (fixed list; anything else is "general").
 $companies = [
-    'general'   => 'SUVERMA GROUP (general)',
-    'altevance' => 'Altevance Global (software)',
-    'dost'      => 'Dost Initiative (counselling)',
-    'lux'       => 'Lux Social (community)',
+    'general'    => 'SUVERMA GROUP (general)',
+    'altevance'  => 'Altevance Global (software)',
+    'dost'       => 'Dost Initiative (counselling)',
+    'friendship' => 'The Friendship Diaries (community)',
 ];
 $company = $companies[$companyKey] ?? $companies['general'];
 

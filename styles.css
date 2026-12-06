@@ -267,6 +267,8 @@ h2 { font-size: clamp(32px, 4vw, 46px); }
 .company h3 { margin: 0; line-height: 0; }
 .co-logo { display: block; height: 58px; width: auto; max-width: 100%; }
 .hero-logo { margin-bottom: 26px; }
+.handle { margin: 22px 0 0; color: var(--muted); font-size: 15px; }
+.handle a { color: var(--accent); font-weight: 600; }
 .hero-logo .co-logo { height: 84px; }
 .hero-center .hero-logo .co-logo { margin: 0 auto; }
 .company p { color: var(--muted); font-size: 15.5px; margin: 0; }

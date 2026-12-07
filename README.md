@@ -4,7 +4,7 @@ Website for SUVERMA GROUP, a Mumbai-based group of companies:
 
 - **Altevance Global** — software
 - **Dost Initiative** — counselling and guidance
-- **The Friendship Diaries** — community events and meetups ("Suhaani shaam aur Dosti ke kissey", Instagram [@thefriendshipdiaries](https://www.instagram.com/thefriendshipdiaries/))
+- **The Friendship Diaries** — community events and meetups ("Suhaani shaam aur Dosti ke kissey", Instagram [@thefriendshipdiaries.mumbai](https://www.instagram.com/thefriendshipdiaries.mumbai/))
 
 Static site (HTML, CSS, vanilla JavaScript) with a small PHP handler for the contact form. There is no build step and no dependencies.
 

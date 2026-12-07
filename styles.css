@@ -289,6 +289,8 @@ h2 { font-size: clamp(32px, 4vw, 46px); }
 .cta-band h2 { font-size: clamp(26px, 3vw, 36px); margin-bottom: .3em; }
 .cta-band p { margin: 0; color: #dcd9f5; max-width: 560px; }
 .cta-band .btn { background: #fff; color: var(--accent); box-shadow: none; flex-shrink: 0; }
+.cta-band .btn-ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .7); }
+.cta-band .btn-ghost:hover { background: rgba(255, 255, 255, .12); color: #fff; border-color: #fff; }
 
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 
